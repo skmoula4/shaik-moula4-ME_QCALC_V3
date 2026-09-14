@@ -9,13 +9,16 @@ public class App {
     }
 
     public static void main(String[] args) {
-       StandardCalculator cal = new StandardCalculator();
-       cal.add(1,1);
-       cal.subtract(20,89);
-       cal.divide(20,8);
-       cal.multiply(2,9);
-       System.out.println(cal.getResult());
+    //    StandardCalculator cal = new StandardCalculator();
+    //    cal.add(1,1);
+    //    cal.subtract(20,89);
+    //    cal.divide(20,8);
+    //    cal.multiply(2,9);
+    //    System.out.println(cal.getResult());
 
+    ScientificCalculator sc = new ScientificCalculator();
+    int result = sc.modulo(10, 3);
+        System.out.println(result);
 
 
     }
