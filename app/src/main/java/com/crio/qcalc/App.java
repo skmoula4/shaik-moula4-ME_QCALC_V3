@@ -9,6 +9,14 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
+       StandardCalculator cal = new StandardCalculator();
+       cal.add(1,1);
+       cal.subtract(20,89);
+       cal.divide(20,8);
+       cal.multiply(2,9);
+       System.out.println(cal.getResult());
+
+
+
     }
 }
